@@ -1,10 +1,9 @@
-# Hi there 👋, I'm Hendry P. Sitorus
+## 👋 Hi, I'm Hendry PS
 
-Software Quality Assurance Engineer & Front-End Developer from Indonesia 🇮🇩
+Software Quality Assurance Engineer with experience in Manual Testing, API Testing, Performance Testing, and Automation Testing.
 
-I enjoy building clean user interfaces and ensuring software quality through manual and automation testing.
+Currently learning Front-End Development using React, Astro, and Tailwind CSS.
 
-💻 QA Engineer
-⚛️ Front-End Developer
-🤖 Playwright Automation
-🌐 React • Astro • Tailwind CSS
+📍 Indonesia
+
+🚀 Open for Freelance & Collaboration
